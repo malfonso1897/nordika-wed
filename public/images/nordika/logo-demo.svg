@@ -1,0 +1,62 @@
+<svg width="2048" height="682" viewBox="0 0 2048 682" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGlow" x1="1024" y1="0" x2="1024" y2="682" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#FDFEFF"/>
+    </linearGradient>
+    <radialGradient id="floorGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(298 488) rotate(90) scale(146 238)">
+      <stop stop-color="#5AAEF0" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#5AAEF0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="topFace" x1="146" y1="105" x2="344" y2="255" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8FDFF"/>
+      <stop offset="0.42" stop-color="#D9F2FF"/>
+      <stop offset="1" stop-color="#A4DCFF"/>
+    </linearGradient>
+    <linearGradient id="leftFace" x1="76" y1="204" x2="316" y2="553" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9CDEFF"/>
+      <stop offset="0.38" stop-color="#5EBCF5"/>
+      <stop offset="1" stop-color="#207BDA"/>
+    </linearGradient>
+    <linearGradient id="rightFace" x1="276" y1="193" x2="506" y2="520" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F7FCFF"/>
+      <stop offset="0.44" stop-color="#D6F1FF"/>
+      <stop offset="1" stop-color="#2D99EE"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="234" y1="135" x2="272" y2="502" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.08"/>
+    </linearGradient>
+    <filter id="shadow" x="18" y="72" width="564" height="526" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="26" stdDeviation="18" flood-color="#2D8EEA" flood-opacity="0.18"/>
+    </filter>
+    <linearGradient id="iceEdge" x1="76" y1="101" x2="482" y2="498" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ECFAFF"/>
+      <stop offset="1" stop-color="#1A84E0"/>
+    </linearGradient>
+    <linearGradient id="iceText" x1="1412" y1="176" x2="1918" y2="470" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#29C8FF"/>
+      <stop offset="1" stop-color="#1AA9F4"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="2048" height="682" fill="url(#bgGlow)"/>
+  <ellipse cx="296" cy="492" rx="226" ry="118" fill="url(#floorGlow)"/>
+
+  <g filter="url(#shadow)">
+    <path d="M292 96L448 154L316 252L148 188L292 96Z" fill="url(#topFace)" stroke="url(#iceEdge)" stroke-width="7"/>
+    <path d="M148 188L316 252L308 500L138 416L148 188Z" fill="url(#leftFace)" stroke="url(#iceEdge)" stroke-width="7"/>
+    <path d="M316 252L448 154L438 392L308 500L316 252Z" fill="url(#rightFace)" stroke="url(#iceEdge)" stroke-width="7"/>
+    <path d="M292 116L356 206L316 252L252 156L292 116Z" fill="white" fill-opacity="0.68"/>
+    <path d="M214 150L256 286L200 382L172 236L214 150Z" fill="white" fill-opacity="0.22"/>
+    <path d="M370 186L370 350" stroke="#FFFFFF" stroke-opacity="0.74" stroke-width="7" stroke-linecap="round"/>
+    <path d="M232 174L274 478" stroke="#FFFFFF" stroke-opacity="0.36" stroke-width="5" stroke-linecap="round"/>
+    <path d="M304 132L322 498" stroke="url(#shine)" stroke-width="9" stroke-linecap="round"/>
+    <path d="M182 272L382 210" stroke="#FFFFFF" stroke-opacity="0.46" stroke-width="5" stroke-linecap="round"/>
+    <path d="M182 316L308 500" stroke="#FFFFFF" stroke-opacity="0.26" stroke-width="5" stroke-linecap="round"/>
+    <path d="M168 202L288 126" stroke="#5EAFF2" stroke-opacity="0.48" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <text x="608" y="414" fill="#0A2B78" font-family="Avenir Next, Montserrat, Arial, Helvetica, sans-serif" font-size="274" font-weight="700" letter-spacing="3">NORDIKA</text>
+  <text x="1608" y="414" fill="url(#iceText)" font-family="Avenir Next, Montserrat, Arial, Helvetica, sans-serif" font-size="274" font-weight="700" letter-spacing="1">ICE</text>
+</svg>
